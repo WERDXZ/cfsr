@@ -1,0 +1,13 @@
+[package]
+name = "cfsr"
+version = "0.1.0"
+edition = "2024"
+description = "CLI for generating Cloudflare Pages _redirects files"
+readme = "README.md"
+license = "MIT"
+keywords = ["cloudflare", "redirects", "pages", "cli", "shortener"]
+categories = ["command-line-utilities", "web-programming"]
+
+[[bin]]
+name = "cfsr"
+path = "src/main.rs"

@@ -1,0 +1,5 @@
+target/
+public/
+redirects.txt
+keep.txt
+wrangler.toml
